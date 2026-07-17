@@ -1,0 +1,12 @@
+{
+  "name": "codex-ticket-bot",
+  "version": "1.0.0",
+  "description": "بوت تكتات ومتجر لسيرفر CodeX",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
